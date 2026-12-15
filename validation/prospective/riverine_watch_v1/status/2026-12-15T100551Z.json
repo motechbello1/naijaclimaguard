@@ -1,0 +1,46 @@
+{
+  "glofas_attempts": [
+    {
+      "elapsed_seconds": 38.923,
+      "issue_date": "2026-12-15",
+      "ok": false,
+      "returncode": 1,
+      "source_age_days": 0,
+      "stderr_tail": "ile \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/ecmwf/datastores/processing.py\", line 480, in _make_results\n    self._wait_on_results()\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/ecmwf/datastores/processing.py\", line 458, in _wait_on_results\n    while not self.results_ready:\n              ^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/ecmwf/datastores/processing.py\", line 472, in results_ready\n    results = self._make_results(wait=False)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/ecmwf/datastores/processing.py\", line 486, in _make_results\n    results = Results.from_request(\"get\", results_url, **self._request_kwargs)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/ecmwf/datastores/processing.py\", line 177, in from_request\n    cads_raise_for_status(response)\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/ecmwf/datastores/processing.py\", line 100, in cads_raise_for_status\n    raise requests.HTTPError(message, response=response)\nrequests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ewds.climate.copernicus.eu/api/retrieve/v1/jobs/c04f09ae-b25d-4fb0-b2dc-37132320cf70/results\nThe job has failed\nThe job failed with: MultiAdaptorNoDataError\n",
+      "stdout_tail": "",
+      "timed_out": false
+    },
+    {
+      "elapsed_seconds": 37.513,
+      "issue_date": "2026-12-14",
+      "ok": false,
+      "returncode": 1,
+      "source_age_days": 1,
+      "stderr_tail": "ile \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/ecmwf/datastores/processing.py\", line 480, in _make_results\n    self._wait_on_results()\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/ecmwf/datastores/processing.py\", line 458, in _wait_on_results\n    while not self.results_ready:\n              ^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/ecmwf/datastores/processing.py\", line 472, in results_ready\n    results = self._make_results(wait=False)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/ecmwf/datastores/processing.py\", line 486, in _make_results\n    results = Results.from_request(\"get\", results_url, **self._request_kwargs)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/ecmwf/datastores/processing.py\", line 177, in from_request\n    cads_raise_for_status(response)\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/ecmwf/datastores/processing.py\", line 100, in cads_raise_for_status\n    raise requests.HTTPError(message, response=response)\nrequests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ewds.climate.copernicus.eu/api/retrieve/v1/jobs/4dda954e-7f38-45fa-b463-6975cb6d3457/results\nThe job has failed\nThe job failed with: MultiAdaptorNoDataError\n",
+      "stdout_tail": "",
+      "timed_out": false
+    },
+    {
+      "elapsed_seconds": 24.976,
+      "issue_date": "2026-12-13",
+      "ok": false,
+      "returncode": 1,
+      "source_age_days": 2,
+      "stderr_tail": "ile \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/ecmwf/datastores/processing.py\", line 480, in _make_results\n    self._wait_on_results()\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/ecmwf/datastores/processing.py\", line 458, in _wait_on_results\n    while not self.results_ready:\n              ^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/ecmwf/datastores/processing.py\", line 472, in results_ready\n    results = self._make_results(wait=False)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/ecmwf/datastores/processing.py\", line 486, in _make_results\n    results = Results.from_request(\"get\", results_url, **self._request_kwargs)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/ecmwf/datastores/processing.py\", line 177, in from_request\n    cads_raise_for_status(response)\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/ecmwf/datastores/processing.py\", line 100, in cads_raise_for_status\n    raise requests.HTTPError(message, response=response)\nrequests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ewds.climate.copernicus.eu/api/retrieve/v1/jobs/57c0587c-3888-42c3-bb51-e3bf4fc8c645/results\nThe job has failed\nThe job failed with: MultiAdaptorNoDataError\n",
+      "stdout_tail": "",
+      "timed_out": false
+    }
+  ],
+  "max_live_emit_age_days": 1,
+  "max_source_age_days": 2,
+  "model_id": "riverine-watch-v1",
+  "operational_run_date": "2026-12-15",
+  "public_action_authorized": false,
+  "reason": "No complete GloFAS operational issue was available within the 0-2 day freshness window.",
+  "recorded_at_utc": "2026-12-15T10:05:51.257181+00:00",
+  "status": "source_delayed_no_model_issue",
+  "supported_locations": [
+    "Lokoja",
+    "Makurdi"
+  ]
+}
